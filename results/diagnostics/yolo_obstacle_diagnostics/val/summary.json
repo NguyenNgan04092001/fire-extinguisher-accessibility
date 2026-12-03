@@ -1,0 +1,27 @@
+{
+  "scope": "v3 validation only; confidence and class-detection diagnostic; NOT end-to-end evaluation",
+  "images": 6,
+  "model": "/Users/mac/Documents/Thạc_sĩ/МПИ-26-1-1/Компьютерное_зрение/fire-extinguisher-accessibility/models/best.pt",
+  "class_names": {
+    "0": "fire_extinguisher",
+    "1": "obstacle"
+  },
+  "thresholds": [
+    0.001,
+    0.05,
+    0.25
+  ],
+  "gt_obstacle_positive_images": 2,
+  "yolo_class1_detected_images_by_conf": {
+    "0.001": 3,
+    "0.05": 0,
+    "0.25": 0
+  },
+  "yolo_class0_detected_images_at_025": 6,
+  "warnings": [
+    "Predictions at confidence 0.001 are diagnostic, not reliable detections.",
+    "A low all-zero MAE on four unobstructed validation images can hide failure on positives.",
+    "Class-1 segmentation is not equivalent to functional access obstruction.",
+    "Do not tune thresholds on the test split; validation size is only six images."
+  ]
+}

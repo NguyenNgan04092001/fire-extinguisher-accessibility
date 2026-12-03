@@ -1,0 +1,12 @@
+{
+  "historical_file": "/Users/mac/Documents/Thạc_sĩ/МПИ-26-1-1/Компьютерное_зрение/fire-extinguisher-accessibility/results/final/accessibility_gt.csv",
+  "review_images": 61,
+  "unique_synthetic_images": 53,
+  "historical_class_distribution": {
+    "0": 20,
+    "1": 30,
+    "2": 11
+  },
+  "blinded_to_old_label_and_qr": true,
+  "note": "Visual review cannot prove physical accessibility. U means indeterminate."
+}

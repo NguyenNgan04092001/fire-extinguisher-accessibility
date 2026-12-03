@@ -1,0 +1,47 @@
+{
+  "scope": "Validation images only; newly overlaid opaque synthetic rectangles, not realistic obstacles",
+  "n_validation_images": 36,
+  "n_instances_with_occlusion": 78,
+  "n_gt_fire_original": 39,
+  "confidence": 0.25,
+  "occlusion_levels": [
+    0.15,
+    0.35
+  ],
+  "overall": {
+    "n": 78,
+    "matched": 65,
+    "missed": 13,
+    "mae_oracle_occluder_matched": 0.19150329108944278,
+    "rmse_oracle_occluder_matched": 0.21391988530753175,
+    "hidden_pixel_recall_mean_matched": 0.16015646308710493,
+    "gt_q_mean_all": 0.24974832217149284
+  },
+  "by_level": {
+    "0.15": {
+      "n": 39,
+      "matched": 36,
+      "missed": 3,
+      "mae_oracle_occluder_matched": 0.11934259046125899,
+      "rmse_oracle_occluder_matched": 0.12282651565536327,
+      "hidden_pixel_recall_mean_matched": 0.18129919569428804,
+      "gt_q_mean_all": 0.14854461383719023
+    },
+    "0.35": {
+      "n": 39,
+      "matched": 29,
+      "missed": 10,
+      "mae_oracle_occluder_matched": 0.2810820918692572,
+      "rmse_oracle_occluder_matched": 0.2895539328191371,
+      "hidden_pixel_recall_mean_matched": 0.133910312264395,
+      "gt_q_mean_all": 0.35095203050579543
+    }
+  },
+  "limitations": [
+    "Predicted fire mask + known experiment occluder mask: oracle-assisted q, not end-to-end RGB q.",
+    "Original validation polygon treated as pre-added-occlusion full mask, not independently verified real amodal GT.",
+    "Rectangular occlusion is artificial; cannot establish real-scene generalization.",
+    "Unmatched fire detections are not assigned zero q error; they are reported separately.",
+    "Do not tune this model or thresholds on test."
+  ]
+}

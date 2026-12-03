@@ -1,0 +1,11 @@
+image,source_type,gt_obstacle_positive,n_pred_0p05,n_pred_0p25,max_conf_0p05,max_conf_0p25,best_iou_at_0p25_from_P2G,reason_to_review,GT_annotation_correct_yes_no_uncertain,failure_category_manual,scene_differences_manual,notes_manual
+base_0040.jpg,base,1,1,1,0.478015661239624,0.478015661239624,0.15194838056680163,detected_needs_mask_review,,,,
+base_0041.jpg,base,1,1,1,0.36656370759010315,0.36656370759010315,0.7475109809663251,detected_needs_mask_review,,,,
+base_0088.jpg,base,0,1,1,0.8474658727645874,0.8474658727645874,,potential_false_positive_or_missing_GT,,,,
+base_0118.jpg,base,1,1,0,0.1328020989894867,,0.0,not_detected_at_0p25,,,,
+base_0138.jpg,base,1,0,0,,,0.0,not_detected_at_0p25,,,,
+base_0161.jpg,base,1,0,0,,,0.0,not_detected_at_0p25,,,,
+real_0008.jpg,supplementary,1,0,0,,,0.0,not_detected_at_0p25,,,,
+real_0011.jpg,supplementary,1,0,0,,,0.0,not_detected_at_0p25,,,,
+v3_0022.png,v3,1,0,0,,,0.0,not_detected_at_0p25,,,,
+v3_0027.png,v3,1,0,0,,,0.0,not_detected_at_0p25,,,,

@@ -1,0 +1,17 @@
+{
+  "synthetic_label_files": 53,
+  "images_processed": 53,
+  "instances_processed": 61,
+  "full_mask_copied_images": 53,
+  "different_fire_annotations": 0,
+  "images_with_gt_occlusion": 29,
+  "instances_with_gt_occlusion": 31,
+  "missing_or_failed": 0,
+  "historical_comparison": {
+    "available": true,
+    "historical_instances": 61,
+    "missing_in_historical": 0,
+    "max_abs_diff_vs_historical_q": 4.9134946111806244e-11,
+    "consistent_with_historical_within_1e-5": true
+  }
+}

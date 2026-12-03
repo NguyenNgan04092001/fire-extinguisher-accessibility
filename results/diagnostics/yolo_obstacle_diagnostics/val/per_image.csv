@@ -1,0 +1,7 @@
+image,scenario,gt_obstacle_pixels,gt_obstacle_present,all_detections_at_conf_0001,max_conf_class_0,max_conf_class_1,n_class0_conf_0p001,n_class1_conf_0p001,class1_mask_iou_conf_0p001,n_class0_conf_0p05,n_class1_conf_0p05,class1_mask_iou_conf_0p05,n_class0_conf_0p25,n_class1_conf_0p25,class1_mask_iou_conf_0p25
+v3_0005.jpg,S0,0,0,2,0.9435006976127625,0.002168474020436406,1,1,0.0,1,0,0.0,1,0,0.0
+v3_0010.jpg,S0,0,0,2,0.7029900550842285,,2,0,0.0,2,0,0.0,2,0,0.0
+v3_0011.png,S1,0,0,1,0.880185604095459,,1,0,0.0,1,0,0.0,1,0,0.0
+v3_0018.png,S1,0,0,2,0.33160045742988586,0.001321406103670597,1,1,0.0,1,0,0.0,1,0,0.0
+v3_0022.png,S2,58148,1,6,0.758110761642456,,6,0,0.0,2,0,0.0,2,0,0.0
+v3_0027.png,S3,109453,1,2,0.922909140586853,0.007891562767326832,1,1,0.005852,1,0,0.0,1,0,0.0

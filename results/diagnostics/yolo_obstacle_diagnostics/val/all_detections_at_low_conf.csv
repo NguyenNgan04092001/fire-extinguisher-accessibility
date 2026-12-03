@@ -1,0 +1,16 @@
+image,scenario,prediction_index,class_id,class_name,confidence,mask_area,iou_with_gt_obstacle,iou_with_gt_fire
+v3_0005.jpg,S0,0,0,fire_extinguisher,0.9435007,45982,0.0,0.873657
+v3_0005.jpg,S0,1,1,obstacle,0.00216847,26541,0.0,0.0
+v3_0010.jpg,S0,0,0,fire_extinguisher,0.70299006,116135,0.0,0.688475
+v3_0010.jpg,S0,1,0,fire_extinguisher,0.52638233,150774,0.0,0.537123
+v3_0011.png,S1,0,0,fire_extinguisher,0.8801856,41314,0.0,0.888411
+v3_0018.png,S1,0,0,fire_extinguisher,0.33160046,51045,0.0,0.349802
+v3_0018.png,S1,1,1,obstacle,0.00132141,50667,0.0,0.0
+v3_0022.png,S2,0,0,fire_extinguisher,0.75811076,10694,0.0,0.596399
+v3_0022.png,S2,1,0,fire_extinguisher,0.39396358,7670,0.0,0.814954
+v3_0022.png,S2,2,0,fire_extinguisher,0.04276311,5278,0.0,0.611602
+v3_0022.png,S2,3,0,fire_extinguisher,0.00978188,5310,0.005482,0.0
+v3_0022.png,S2,4,0,fire_extinguisher,0.00903275,8158,0.068349,0.0
+v3_0022.png,S2,5,0,fire_extinguisher,0.00367448,5492,0.005324,0.0
+v3_0027.png,S3,0,0,fire_extinguisher,0.92290914,52525,0.017322,0.808118
+v3_0027.png,S3,1,1,obstacle,0.00789156,39908,0.005852,0.0

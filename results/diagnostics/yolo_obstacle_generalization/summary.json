@@ -1,0 +1,133 @@
+{
+  "scope": "TRAIN source positives + sampled TRAIN negatives; all VAL; NO TEST; NOT functional-access evaluation",
+  "model": "/Users/mac/Documents/Thạc_sĩ/МПИ-26-1-1/Компьютерное_зрение/fire-extinguisher-accessibility/models/best.pt",
+  "low_conf": 0.001,
+  "negative_train_sample_seed": 42,
+  "negative_train_sample_size": 20,
+  "group_results": {
+    "train_base": {
+      "images": 33,
+      "gt_positive_images": 14,
+      "gt_negative_images": 19,
+      "positive_images_with_any_c1_at_0p05": 14,
+      "positive_images_hit_iou_ge_0p1_at_0p05": 14,
+      "positive_images_hit_iou_ge_0p5_at_0p05": 13,
+      "negative_images_with_any_c1_at_0p05": 4,
+      "positive_images_with_any_c1_at_0p25": 14,
+      "positive_images_hit_iou_ge_0p1_at_0p25": 14,
+      "positive_images_hit_iou_ge_0p5_at_0p25": 13,
+      "negative_images_with_any_c1_at_0p25": 3
+    },
+    "train_real": {
+      "images": 37,
+      "gt_positive_images": 17,
+      "gt_negative_images": 20,
+      "positive_images_with_any_c1_at_0p05": 17,
+      "positive_images_hit_iou_ge_0p1_at_0p05": 17,
+      "positive_images_hit_iou_ge_0p5_at_0p05": 16,
+      "negative_images_with_any_c1_at_0p05": 4,
+      "positive_images_with_any_c1_at_0p25": 17,
+      "positive_images_hit_iou_ge_0p1_at_0p25": 17,
+      "positive_images_hit_iou_ge_0p5_at_0p25": 16,
+      "negative_images_with_any_c1_at_0p25": 3
+    },
+    "train_supplementary": {
+      "images": 1,
+      "gt_positive_images": 1,
+      "gt_negative_images": 0,
+      "positive_images_with_any_c1_at_0p05": 1,
+      "positive_images_hit_iou_ge_0p1_at_0p05": 1,
+      "positive_images_hit_iou_ge_0p5_at_0p05": 1,
+      "negative_images_with_any_c1_at_0p05": 0,
+      "positive_images_with_any_c1_at_0p25": 1,
+      "positive_images_hit_iou_ge_0p1_at_0p25": 1,
+      "positive_images_hit_iou_ge_0p5_at_0p25": 1,
+      "negative_images_with_any_c1_at_0p25": 0
+    },
+    "train_synthetic": {
+      "images": 53,
+      "gt_positive_images": 53,
+      "gt_negative_images": 0,
+      "positive_images_with_any_c1_at_0p05": 53,
+      "positive_images_hit_iou_ge_0p1_at_0p05": 53,
+      "positive_images_hit_iou_ge_0p5_at_0p05": 52,
+      "negative_images_with_any_c1_at_0p05": 0,
+      "positive_images_with_any_c1_at_0p25": 53,
+      "positive_images_hit_iou_ge_0p1_at_0p25": 53,
+      "positive_images_hit_iou_ge_0p5_at_0p25": 52,
+      "negative_images_with_any_c1_at_0p25": 0
+    },
+    "train_v3": {
+      "images": 3,
+      "gt_positive_images": 2,
+      "gt_negative_images": 1,
+      "positive_images_with_any_c1_at_0p05": 2,
+      "positive_images_hit_iou_ge_0p1_at_0p05": 2,
+      "positive_images_hit_iou_ge_0p5_at_0p05": 2,
+      "negative_images_with_any_c1_at_0p05": 0,
+      "positive_images_with_any_c1_at_0p25": 2,
+      "positive_images_hit_iou_ge_0p1_at_0p25": 2,
+      "positive_images_hit_iou_ge_0p5_at_0p25": 2,
+      "negative_images_with_any_c1_at_0p25": 0
+    },
+    "val_base": {
+      "images": 26,
+      "gt_positive_images": 5,
+      "gt_negative_images": 21,
+      "positive_images_with_any_c1_at_0p05": 3,
+      "positive_images_hit_iou_ge_0p1_at_0p05": 3,
+      "positive_images_hit_iou_ge_0p5_at_0p05": 1,
+      "negative_images_with_any_c1_at_0p05": 2,
+      "positive_images_with_any_c1_at_0p25": 2,
+      "positive_images_hit_iou_ge_0p1_at_0p25": 2,
+      "positive_images_hit_iou_ge_0p5_at_0p25": 1,
+      "negative_images_with_any_c1_at_0p25": 1
+    },
+    "val_real": {
+      "images": 36,
+      "gt_positive_images": 9,
+      "gt_negative_images": 27,
+      "positive_images_with_any_c1_at_0p05": 3,
+      "positive_images_hit_iou_ge_0p1_at_0p05": 3,
+      "positive_images_hit_iou_ge_0p5_at_0p05": 1,
+      "negative_images_with_any_c1_at_0p05": 2,
+      "positive_images_with_any_c1_at_0p25": 2,
+      "positive_images_hit_iou_ge_0p1_at_0p25": 2,
+      "positive_images_hit_iou_ge_0p5_at_0p25": 1,
+      "negative_images_with_any_c1_at_0p25": 1
+    },
+    "val_supplementary": {
+      "images": 4,
+      "gt_positive_images": 2,
+      "gt_negative_images": 2,
+      "positive_images_with_any_c1_at_0p05": 0,
+      "positive_images_hit_iou_ge_0p1_at_0p05": 0,
+      "positive_images_hit_iou_ge_0p5_at_0p05": 0,
+      "negative_images_with_any_c1_at_0p05": 0,
+      "positive_images_with_any_c1_at_0p25": 0,
+      "positive_images_hit_iou_ge_0p1_at_0p25": 0,
+      "positive_images_hit_iou_ge_0p5_at_0p25": 0,
+      "negative_images_with_any_c1_at_0p25": 0
+    },
+    "val_v3": {
+      "images": 6,
+      "gt_positive_images": 2,
+      "gt_negative_images": 4,
+      "positive_images_with_any_c1_at_0p05": 0,
+      "positive_images_hit_iou_ge_0p1_at_0p05": 0,
+      "positive_images_hit_iou_ge_0p5_at_0p05": 0,
+      "negative_images_with_any_c1_at_0p05": 0,
+      "positive_images_with_any_c1_at_0p25": 0,
+      "positive_images_hit_iou_ge_0p1_at_0p25": 0,
+      "positive_images_hit_iou_ge_0p5_at_0p25": 0,
+      "negative_images_with_any_c1_at_0p25": 0
+    }
+  },
+  "interpretation_note": [
+    "An image-level class-1 detection without mask IoU is not necessarily a correct obstacle detection.",
+    "Class-1 labels mean potential obstacles, not functional access obstruction.",
+    "Results on train images diagnose memorization/domain shift but are not generalization evidence.",
+    "Never choose a threshold using held-out test data.",
+    "Absence of predicted obstacles must not be treated as proof that access is clear."
+  ]
+}

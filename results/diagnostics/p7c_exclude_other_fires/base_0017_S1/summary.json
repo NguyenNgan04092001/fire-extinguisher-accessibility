@@ -1,0 +1,8 @@
+{
+  "scope": "One TRAIN image; post-processing only; not validation/test/end-to-end",
+  "image": "base_0017_S1.png",
+  "instances": 3,
+  "mean_abs_error_baseline": 0.1777584087022778,
+  "mean_abs_error_after_excluding_fire_pixels": 0.10308687359985763,
+  "note": "Candidate ranking unchanged. Any remaining error may come from floors/background, unmarked objects, geometry, or incomplete obstacle labels. Do not use this to claim generalization."
+}

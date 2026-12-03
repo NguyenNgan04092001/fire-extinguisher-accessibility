@@ -1,0 +1,52 @@
+{
+  "scope": "Exploratory v3 validation; GT fire geometry, NOT end-to-end",
+  "split": "val",
+  "images": 6,
+  "yolo_conf": 0.25,
+  "methods": {
+    "single": {
+      "n": 6,
+      "mae": 0.24316546652034846,
+      "rmse": 0.27303094311430376,
+      "pearson": -0.4593575845637957
+    },
+    "union": {
+      "n": 6,
+      "mae": 0.46810654426326725,
+      "rmse": 0.48853097885398206,
+      "pearson": 0.6729758491037267
+    },
+    "yolo_only": {
+      "n": 6,
+      "mae": 0.08708793848620078,
+      "rmse": 0.171229765728915,
+      "pearson": null
+    },
+    "gated_single": {
+      "n": 6,
+      "mae": 0.08708793848620078,
+      "rmse": 0.171229765728915,
+      "pearson": null
+    },
+    "gated_union": {
+      "n": 6,
+      "mae": 0.08708793848620078,
+      "rmse": 0.171229765728915,
+      "pearson": null
+    }
+  },
+  "mean_pred_r_when_gt_zero": {
+    "single": 0.29613222396787964,
+    "union": 0.45511932315975884,
+    "yolo_only": 0.0,
+    "gated_single": 0.0,
+    "gated_union": 0.0
+  },
+  "warnings": [
+    "YOLO is trained on the project dataset; predictions can still be incorrect.",
+    "Mask intersection with YOLO is an exploratory spatial-semantic proxy, not functional-obstacle recognition.",
+    "Only validation data may guide method development. Preserve held-out test for final evaluation.",
+    "GT fire segmentation is used for zones. Therefore these metrics are NOT automatic end-to-end metrics.",
+    "Only six validation images are available. Interpret changes cautiously."
+  ]
+}

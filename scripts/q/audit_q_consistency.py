@@ -13,7 +13,7 @@ from scripts.q.compute_occlusion_q_instances import (
 )
 
 
-IMAGE_DIR = Path("data/cvat_synthetic/images")
+IMAGE_DIR = Path("data/fire_accessibility_source/images/train")
 LABEL_DIR = Path("annotations/cvat_synthetic/labels/train")
 
 OUT = Path("outputs/q_annotation_audit.csv")

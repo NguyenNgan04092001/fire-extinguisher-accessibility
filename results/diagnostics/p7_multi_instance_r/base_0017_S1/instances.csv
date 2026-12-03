@@ -1,0 +1,4 @@
+image,instance_id,yolo_detection_id,fire_confidence,r1,r2,r,z1_area,z2_area,z2_valid,fastsam_mask_id,obstacle_status,estimation_mode
+base_0017_S1.png,1,0,0.9379845857620239,0.0646727519906778,0.4603174603174603,0.18336616448871254,5149,3213,True,12,selected_one_mask,predicted_fire_and_single_fastsam_obstacle
+base_0017_S1.png,2,1,0.9326927661895752,0.17203311867525298,0.4689922480620155,0.2611208574912817,1087,774,True,28,selected_one_mask,predicted_fire_and_single_fastsam_obstacle
+base_0017_S1.png,3,3,0.7300952672958374,0.18883712085195398,0.0,0.13218598459636777,21034,1603,True,23,selected_one_mask,predicted_fire_and_single_fastsam_obstacle

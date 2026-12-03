@@ -1,0 +1,4 @@
+p7_fire_id,yolo_detection_id,confidence,gt_fire_id,fire_mask_iou_vs_full_gt,predicted_r,fastsam_mask_id,note
+1,0,0.9379845857620239,3,0.9263687853996224,0.18336616448871254,12,IoU compares YOLO visible prediction with full base GT; cannot prove segmentation accuracy
+2,1,0.9326927661895752,1,0.8560794044665012,0.2611208574912817,28,IoU compares YOLO visible prediction with full base GT; cannot prove segmentation accuracy
+3,3,0.7300952672958374,2,0.960397933805242,0.13218598459636777,23,IoU compares YOLO visible prediction with full base GT; cannot prove segmentation accuracy

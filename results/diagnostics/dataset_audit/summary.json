@@ -1,0 +1,82 @@
+{
+  "summary": {
+    "base": {
+      "total": 0,
+      "splits": {
+        "train": {},
+        "val": {},
+        "test": {}
+      },
+      "components": {}
+    },
+    "source": {
+      "total": 271,
+      "splits": {
+        "train": {
+          "base": 123,
+          "synthetic": 53,
+          "supplementary": 6,
+          "v3": 14
+        },
+        "val": {
+          "base": 26,
+          "supplementary": 4,
+          "v3": 6
+        },
+        "test": {
+          "base": 27,
+          "supplementary": 4,
+          "v3": 8
+        }
+      },
+      "components": {
+        "base": 176,
+        "synthetic": 53,
+        "supplementary": 14,
+        "v3": 28
+      }
+    },
+    "augmented": {
+      "total": 1177,
+      "splits": {
+        "train": {
+          "base": 492,
+          "synthetic": 530,
+          "supplementary": 24,
+          "v3": 56
+        },
+        "val": {
+          "base": 26,
+          "supplementary": 4,
+          "v3": 6
+        },
+        "test": {
+          "base": 27,
+          "supplementary": 4,
+          "v3": 8
+        }
+      },
+      "components": {
+        "base": 545,
+        "synthetic": 530,
+        "supplementary": 32,
+        "v3": 70
+      }
+    },
+    "synthetic_checked": 53,
+    "classification": {
+      "qr_instances": 61,
+      "gt_instances": 61,
+      "unique_images": 53,
+      "unique_base_families": 53,
+      "label_distribution": {
+        "0": 20,
+        "1": 30,
+        "2": 11
+      }
+    }
+  },
+  "issue_counts": {
+    "INFO": 2
+  }
+}

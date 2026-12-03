@@ -1,0 +1,34 @@
+{
+  "purpose": "Manual audit of FastSAM accepted candidate semantics on validation",
+  "not_for_model_selection_from_test": true,
+  "images": [
+    {
+      "file_name": "v3_0018.png",
+      "scenario": "S1",
+      "candidates_total": 115,
+      "accepted": 27,
+      "gallery_count": 12,
+      "gt_r": 0.0,
+      "baseline_single_r": 0.320681
+    },
+    {
+      "file_name": "v3_0022.png",
+      "scenario": "S2",
+      "candidates_total": 138,
+      "accepted": 37,
+      "gallery_count": 12,
+      "gt_r": 0.120907,
+      "baseline_single_r": 0.080872
+    },
+    {
+      "file_name": "v3_0027.png",
+      "scenario": "S3",
+      "candidates_total": 167,
+      "accepted": 15,
+      "gallery_count": 12,
+      "gt_r": 0.401621,
+      "baseline_single_r": 0.167192
+    }
+  ],
+  "notes": "Masks shown for human review; no labels or score thresholds assigned automatically."
+}

@@ -1,0 +1,3 @@
+severity,code,detail,evidence
+INFO,DATASET_NOT_LOCAL,Cannot inspect base_yolo: directory missing,/Users/mac/Documents/Thạc_sĩ/МПИ-26-1-1/Компьютерное_зрение/fire-extinguisher-accessibility/data/base_yolo
+INFO,SCENE_LEAKAGE_UNCHECKED,Exact hashes and base IDs cannot prove different filenames show the same scene; manual scene_id audit is needed,

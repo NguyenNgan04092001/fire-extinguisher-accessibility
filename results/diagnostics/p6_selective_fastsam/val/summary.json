@@ -1,0 +1,52 @@
+{
+  "scope": "v3 VAL only, GT fire zones; FastSAM-generated obstacles; NOT end-to-end",
+  "images": 6,
+  "gt_positive_images": 2,
+  "gt_zero_images": 4,
+  "method_metrics": {
+    "single": {
+      "n": 6,
+      "mae": 0.24316546652034846,
+      "rmse": 0.27303094311430376,
+      "pearson": -0.4593575845637957
+    },
+    "selective": {
+      "n": 6,
+      "mae": 0.22741326808379414,
+      "rmse": 0.2620097893306344,
+      "pearson": -0.18062578104806512
+    },
+    "union_all": {
+      "n": 6,
+      "mae": 0.46810654426326725,
+      "rmse": 0.48853097885398206,
+      "pearson": 0.6729758491037267
+    }
+  },
+  "positive_negative_diagnostics": {
+    "single": {
+      "mean_pred_on_gt_zero": 0.29613222396787964,
+      "mean_abs_error_on_positive": 0.13723195162528606,
+      "positive_scenes_predicted_as_zero": 0
+    },
+    "selective": {
+      "mean_pred_on_gt_zero": 0.29613222396787964,
+      "mean_abs_error_on_positive": 0.08997535631562315,
+      "positive_scenes_predicted_as_zero": 0
+    },
+    "union_all": {
+      "mean_pred_on_gt_zero": 0.45511932315975884,
+      "mean_abs_error_on_positive": 0.49408098647028414,
+      "positive_scenes_predicted_as_zero": 0
+    }
+  },
+  "images_with_additional_selected_masks": 1,
+  "selection_rule": "best + at most one mask: score>=0.7*best, specificity>=0.6, duplicate-intersection/min-area<=0.15",
+  "caveats": [
+    "This is one predeclared exploratory hypothesis, not a validated improvement.",
+    "GT obstacle masks are used for evaluation only, not selection.",
+    "No test data accessed; do not tune rules on test.",
+    "Six validation images do not support reliable generalization claims.",
+    "GT fire mask means this is not full RGB-to-r evaluation."
+  ]
+}

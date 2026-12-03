@@ -1,0 +1,21 @@
+{
+  "scope": "diagnostic on synthetic training images; NOT independent test",
+  "images_processed": 53,
+  "instances_processed": 61,
+  "instances_matched": 61,
+  "instances_unmatched": 0,
+  "q_pred_with_gt_obstacle": {
+    "n": 61,
+    "mae": 0.011818307742770906,
+    "rmse": 0.032242393303036555,
+    "pearson": 0.9764820481919254
+  },
+  "q_legacy_gt_full_complement": {
+    "n": 61,
+    "mae": 0.0939839963346596,
+    "rmse": 0.14188932159121614,
+    "pearson": 0.16699719011595796
+  },
+  "failures": [],
+  "note": "q_pred_with_gt_obstacle requires ground-truth obstacle masks. q_legacy additionally requires GT full mask. Neither is automatic q."
+}

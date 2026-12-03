@@ -1,0 +1,52 @@
+{
+  "scope": "exploratory TRAIN only, no test or validation, no end-to-end claim",
+  "image": "base_0017_S1.png",
+  "n_detected_fires": 3,
+  "fastsam_candidate_masks": 39,
+  "min_retained_fraction": 0.5,
+  "per_fire": [
+    {
+      "p7_fire_id": 1,
+      "r_baseline": 0.18336616448871254,
+      "r_posthoc": 0.18336616448871254,
+      "r_reranked": 0.18336616448871254,
+      "p7_original_mask_id": "12",
+      "original_mask_reproduced": true,
+      "reranked_mask_id": 12,
+      "reranked_score": 0.16765608969534213,
+      "candidate_count_total": 39,
+      "candidate_count_accepted": 14,
+      "baseline_candidate_fire_pixels_removed": 0,
+      "reranked_selected_pixels": 2342
+    },
+    {
+      "p7_fire_id": 2,
+      "r_baseline": 0.2611208574912817,
+      "r_posthoc": 0.037106252184021166,
+      "r_reranked": 0.253081876724931,
+      "p7_original_mask_id": "28",
+      "original_mask_reproduced": true,
+      "reranked_mask_id": 20,
+      "reranked_score": 0.018687790399192904,
+      "candidate_count_total": 39,
+      "candidate_count_accepted": 1,
+      "baseline_candidate_fire_pixels_removed": 1363,
+      "reranked_selected_pixels": 4441
+    },
+    {
+      "p7_fire_id": 3,
+      "r_baseline": 0.13218598459636777,
+      "r_posthoc": 0.13218598459636777,
+      "r_reranked": 0.19499760094920432,
+      "p7_original_mask_id": "23",
+      "original_mask_reproduced": true,
+      "reranked_mask_id": 31,
+      "reranked_score": 0.17494904044579354,
+      "candidate_count_total": 39,
+      "candidate_count_accepted": 20,
+      "baseline_candidate_fire_pixels_removed": 0,
+      "reranked_selected_pixels": 4732
+    }
+  ],
+  "caution": "Other extinguishers can physically obstruct access; excluding them reflects current class-1 labeling convention only. A low r does not imply safety. No tuning on a single train image."
+}

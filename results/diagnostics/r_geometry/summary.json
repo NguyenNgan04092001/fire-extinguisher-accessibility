@@ -1,0 +1,14 @@
+{
+  "scope": "GT-derived geometry on synthetic images. NOT end-to-end automatic and NOT held-out validation.",
+  "synthetic_label_files": 53,
+  "images_processed": 53,
+  "instances_processed": 61,
+  "z2_valid_instances": 61,
+  "z2_invalid_instances": 0,
+  "multi_obstacle_instances": 4,
+  "historical_csv": "/Users/mac/Documents/Thạc_sĩ/МПИ-26-1-1/Компьютерное_зрение/fire-extinguisher-accessibility/results/final/qr_synthetic_instances.csv",
+  "historical_instances": 61,
+  "matched_historical": 61,
+  "max_abs_diff_vs_historical": 0.0,
+  "issues_by_severity": {}
+}

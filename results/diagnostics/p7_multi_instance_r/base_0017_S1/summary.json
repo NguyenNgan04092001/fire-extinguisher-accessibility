@@ -1,0 +1,16 @@
+{
+  "image": "/Users/mac/Documents/Thạc_sĩ/МПИ-26-1-1/Компьютерное_зрение/fire-extinguisher-accessibility/data/fire_accessibility_source/images/train/base_0017_S1.png",
+  "model": "/Users/mac/Documents/Thạc_sĩ/МПИ-26-1-1/Компьютерное_зрение/fire-extinguisher-accessibility/models/best.pt",
+  "fastsam": "/Users/mac/Documents/Thạc_sĩ/МПИ-26-1-1/Компьютерное_зрение/fire-extinguisher-accessibility/FastSAM-s.pt",
+  "conf": 0.25,
+  "yolo_class0_detections": 3,
+  "processed_fire_instances": 3,
+  "comparison": "P7 uses original single-mask FastSAM, not P6 selective candidate union",
+  "limitations": [
+    "No amodal q computed",
+    "Predictions are not validated ground truth",
+    "Only YOLO-detected extinguishers are processed",
+    "FastSAM inference is repeated per extinguisher for code compatibility",
+    "Absence of a selected obstacle mask does not prove clear access"
+  ]
+}

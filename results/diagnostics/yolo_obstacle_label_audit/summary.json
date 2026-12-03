@@ -1,0 +1,232 @@
+{
+  "scope": "Read-only YOLO label audit. Counts do not establish model performance or label quality.",
+  "by_source_and_split": [
+    {
+      "dataset": "fire_accessibility_augmented",
+      "split": "test",
+      "source_type": "base",
+      "images": 27,
+      "fire_instances": 30,
+      "obstacle_instances": 0,
+      "obstacle_positive_images": 0,
+      "empty_labels": 0,
+      "unique_families": 27
+    },
+    {
+      "dataset": "fire_accessibility_augmented",
+      "split": "test",
+      "source_type": "supplementary",
+      "images": 4,
+      "fire_instances": 8,
+      "obstacle_instances": 5,
+      "obstacle_positive_images": 2,
+      "empty_labels": 0,
+      "unique_families": 4
+    },
+    {
+      "dataset": "fire_accessibility_augmented",
+      "split": "test",
+      "source_type": "v3",
+      "images": 8,
+      "fire_instances": 10,
+      "obstacle_instances": 4,
+      "obstacle_positive_images": 4,
+      "empty_labels": 0,
+      "unique_families": 8
+    },
+    {
+      "dataset": "fire_accessibility_augmented",
+      "split": "train",
+      "source_type": "base",
+      "images": 492,
+      "fire_instances": 552,
+      "obstacle_instances": 72,
+      "obstacle_positive_images": 56,
+      "empty_labels": 0,
+      "unique_families": 123
+    },
+    {
+      "dataset": "fire_accessibility_augmented",
+      "split": "train",
+      "source_type": "supplementary",
+      "images": 24,
+      "fire_instances": 24,
+      "obstacle_instances": 4,
+      "obstacle_positive_images": 4,
+      "empty_labels": 0,
+      "unique_families": 6
+    },
+    {
+      "dataset": "fire_accessibility_augmented",
+      "split": "train",
+      "source_type": "synthetic",
+      "images": 530,
+      "fire_instances": 610,
+      "obstacle_instances": 580,
+      "obstacle_positive_images": 530,
+      "empty_labels": 0,
+      "unique_families": 53
+    },
+    {
+      "dataset": "fire_accessibility_augmented",
+      "split": "train",
+      "source_type": "v3",
+      "images": 56,
+      "fire_instances": 56,
+      "obstacle_instances": 8,
+      "obstacle_positive_images": 8,
+      "empty_labels": 0,
+      "unique_families": 14
+    },
+    {
+      "dataset": "fire_accessibility_augmented",
+      "split": "val",
+      "source_type": "base",
+      "images": 26,
+      "fire_instances": 29,
+      "obstacle_instances": 8,
+      "obstacle_positive_images": 5,
+      "empty_labels": 0,
+      "unique_families": 26
+    },
+    {
+      "dataset": "fire_accessibility_augmented",
+      "split": "val",
+      "source_type": "supplementary",
+      "images": 4,
+      "fire_instances": 4,
+      "obstacle_instances": 3,
+      "obstacle_positive_images": 2,
+      "empty_labels": 0,
+      "unique_families": 4
+    },
+    {
+      "dataset": "fire_accessibility_augmented",
+      "split": "val",
+      "source_type": "v3",
+      "images": 6,
+      "fire_instances": 6,
+      "obstacle_instances": 2,
+      "obstacle_positive_images": 2,
+      "empty_labels": 0,
+      "unique_families": 6
+    },
+    {
+      "dataset": "fire_accessibility_source",
+      "split": "test",
+      "source_type": "base",
+      "images": 27,
+      "fire_instances": 30,
+      "obstacle_instances": 0,
+      "obstacle_positive_images": 0,
+      "empty_labels": 0,
+      "unique_families": 27
+    },
+    {
+      "dataset": "fire_accessibility_source",
+      "split": "test",
+      "source_type": "supplementary",
+      "images": 4,
+      "fire_instances": 8,
+      "obstacle_instances": 5,
+      "obstacle_positive_images": 2,
+      "empty_labels": 0,
+      "unique_families": 4
+    },
+    {
+      "dataset": "fire_accessibility_source",
+      "split": "test",
+      "source_type": "v3",
+      "images": 8,
+      "fire_instances": 10,
+      "obstacle_instances": 4,
+      "obstacle_positive_images": 4,
+      "empty_labels": 0,
+      "unique_families": 8
+    },
+    {
+      "dataset": "fire_accessibility_source",
+      "split": "train",
+      "source_type": "base",
+      "images": 123,
+      "fire_instances": 138,
+      "obstacle_instances": 18,
+      "obstacle_positive_images": 14,
+      "empty_labels": 0,
+      "unique_families": 123
+    },
+    {
+      "dataset": "fire_accessibility_source",
+      "split": "train",
+      "source_type": "supplementary",
+      "images": 6,
+      "fire_instances": 6,
+      "obstacle_instances": 1,
+      "obstacle_positive_images": 1,
+      "empty_labels": 0,
+      "unique_families": 6
+    },
+    {
+      "dataset": "fire_accessibility_source",
+      "split": "train",
+      "source_type": "synthetic",
+      "images": 53,
+      "fire_instances": 61,
+      "obstacle_instances": 58,
+      "obstacle_positive_images": 53,
+      "empty_labels": 0,
+      "unique_families": 53
+    },
+    {
+      "dataset": "fire_accessibility_source",
+      "split": "train",
+      "source_type": "v3",
+      "images": 14,
+      "fire_instances": 14,
+      "obstacle_instances": 2,
+      "obstacle_positive_images": 2,
+      "empty_labels": 0,
+      "unique_families": 14
+    },
+    {
+      "dataset": "fire_accessibility_source",
+      "split": "val",
+      "source_type": "base",
+      "images": 26,
+      "fire_instances": 29,
+      "obstacle_instances": 8,
+      "obstacle_positive_images": 5,
+      "empty_labels": 0,
+      "unique_families": 26
+    },
+    {
+      "dataset": "fire_accessibility_source",
+      "split": "val",
+      "source_type": "supplementary",
+      "images": 4,
+      "fire_instances": 4,
+      "obstacle_instances": 3,
+      "obstacle_positive_images": 2,
+      "empty_labels": 0,
+      "unique_families": 4
+    },
+    {
+      "dataset": "fire_accessibility_source",
+      "split": "val",
+      "source_type": "v3",
+      "images": 6,
+      "fire_instances": 6,
+      "obstacle_instances": 2,
+      "obstacle_positive_images": 2,
+      "empty_labels": 0,
+      "unique_families": 6
+    }
+  ],
+  "issues": {},
+  "files_scanned": 1448,
+  "observations": [
+    "Photometric augmentation increases image frequency without adding independent scenes.",
+    "Positive class-1 polygon labels are potential obstacles, not automatically functional access obstructions.",
+    "Inspect qualitative label accuracy and training checkpoint/class-wise metrics separately."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "image": "base_0017_S1.png",
+  "gt_label_path": "/Users/mac/Documents/Thạc_sĩ/МПИ-26-1-1/Компьютерное_зрение/fire-extinguisher-accessibility/annotations/cvat_base/labels/train/base_0017.txt",
+  "num_yolo_detections": 3,
+  "num_full_gt_instances": 3,
+  "matched_gt_ids": [
+    1,
+    2,
+    3
+  ],
+  "unmatched_gt_ids": [],
+  "unmatched_prediction_ids": [],
+  "iou_matrix_pred_rows_gt_columns": [
+    [
+      0.0,
+      0.0,
+      0.9263687853996224
+    ],
+    [
+      0.8560794044665012,
+      0.00532825880114177,
+      0.0
+    ],
+    [
+      0.0033834586466165413,
+      0.960397933805242,
+      0.001606086221470837
+    ]
+  ],
+  "warning": "Do not compare P7 detection IDs with historical GT instance IDs without matching; IoU is vs full/amodal GT."
+}

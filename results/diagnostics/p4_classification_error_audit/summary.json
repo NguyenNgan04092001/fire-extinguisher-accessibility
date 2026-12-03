@@ -1,0 +1,217 @@
+{
+  "scope": "saved out-of-fold predictions, q/r from synthetic annotated masks; not end-to-end RGB evaluation",
+  "instances": 61,
+  "unique_images": 53,
+  "gt_distribution": {
+    "0": 20,
+    "1": 30,
+    "2": 11
+  },
+  "models": {
+    "M1_q": {
+      "confusion_matrix_rows_gt_cols_pred": [
+        [
+          15,
+          3,
+          2
+        ],
+        [
+          19,
+          4,
+          7
+        ],
+        [
+          3,
+          1,
+          7
+        ]
+      ],
+      "accuracy": 0.4262295081967213,
+      "balanced_accuracy": 0.5065656565656566,
+      "macro_f1": 0.4184535412605588,
+      "class_metrics": {
+        "0": {
+          "support": 20,
+          "tp": 15,
+          "fp": 22,
+          "fn": 5,
+          "precision": 0.40540540540540543,
+          "recall": 0.75,
+          "f1": 0.5263157894736842
+        },
+        "1": {
+          "support": 30,
+          "tp": 4,
+          "fp": 4,
+          "fn": 26,
+          "precision": 0.5,
+          "recall": 0.13333333333333333,
+          "f1": 0.21052631578947367
+        },
+        "2": {
+          "support": 11,
+          "tp": 7,
+          "fp": 9,
+          "fn": 4,
+          "precision": 0.4375,
+          "recall": 0.6363636363636364,
+          "f1": 0.5185185185185185
+        }
+      }
+    },
+    "M2_r": {
+      "confusion_matrix_rows_gt_cols_pred": [
+        [
+          15,
+          4,
+          1
+        ],
+        [
+          6,
+          15,
+          9
+        ],
+        [
+          2,
+          1,
+          8
+        ]
+      ],
+      "accuracy": 0.6229508196721312,
+      "balanced_accuracy": 0.6590909090909091,
+      "macro_f1": 0.6164661855118952,
+      "class_metrics": {
+        "0": {
+          "support": 20,
+          "tp": 15,
+          "fp": 8,
+          "fn": 5,
+          "precision": 0.6521739130434783,
+          "recall": 0.75,
+          "f1": 0.6976744186046512
+        },
+        "1": {
+          "support": 30,
+          "tp": 15,
+          "fp": 5,
+          "fn": 15,
+          "precision": 0.75,
+          "recall": 0.5,
+          "f1": 0.6
+        },
+        "2": {
+          "support": 11,
+          "tp": 8,
+          "fp": 10,
+          "fn": 3,
+          "precision": 0.4444444444444444,
+          "recall": 0.7272727272727273,
+          "f1": 0.5517241379310345
+        }
+      }
+    },
+    "M3_qr": {
+      "confusion_matrix_rows_gt_cols_pred": [
+        [
+          15,
+          4,
+          1
+        ],
+        [
+          7,
+          18,
+          5
+        ],
+        [
+          2,
+          2,
+          7
+        ]
+      ],
+      "accuracy": 0.6557377049180327,
+      "balanced_accuracy": 0.6621212121212121,
+      "macro_f1": 0.6439393939393939,
+      "class_metrics": {
+        "0": {
+          "support": 20,
+          "tp": 15,
+          "fp": 9,
+          "fn": 5,
+          "precision": 0.625,
+          "recall": 0.75,
+          "f1": 0.6818181818181818
+        },
+        "1": {
+          "support": 30,
+          "tp": 18,
+          "fp": 6,
+          "fn": 12,
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666666
+        },
+        "2": {
+          "support": 11,
+          "tp": 7,
+          "fp": 6,
+          "fn": 4,
+          "precision": 0.5384615384615384,
+          "recall": 0.6363636363636364,
+          "f1": 0.5833333333333334
+        }
+      }
+    }
+  },
+  "M2_vs_M3": {
+    "changed_instances": 8,
+    "improvements": 5,
+    "regressions": 3,
+    "both_wrong_different_predictions": 0,
+    "exploratory_exact_mcnemar_p": 0.7265625,
+    "significance_note": "Exploratory only; small dependent dataset and overlapping CV training folds."
+  },
+  "class2": {
+    "support": 11,
+    "M2_missed": 3,
+    "M3_missed": 4,
+    "q_and_r_both_zero": [
+      "base_0017_S1.png"
+    ]
+  },
+  "repeated_cv": {
+    "n_repeats": 50,
+    "note": "Percentiles across random CV partitions; NOT a 95% confidence interval.",
+    "M1_q_macro_f1": {
+      "mean": 0.41768008930698153,
+      "std": 0.014962671023343482,
+      "p2_5": 0.3829458891515629,
+      "p97_5": 0.4512382832232123,
+      "positive_repeats": 50
+    },
+    "M2_r_macro_f1": {
+      "mean": 0.6255277185229583,
+      "std": 0.020388250475753045,
+      "p2_5": 0.5941537076301688,
+      "p97_5": 0.6636685142170003,
+      "positive_repeats": 50
+    },
+    "M3_q_r_macro_f1": {
+      "mean": 0.6517630430972035,
+      "std": 0.013311630300592405,
+      "p2_5": 0.6401741772439447,
+      "p97_5": 0.6865265586062776,
+      "positive_repeats": 50
+    },
+    "delta_M3_M2_macro_f1": {
+      "mean": 0.026235324574245142,
+      "std": 0.0256014949044991,
+      "p2_5": -0.02222148579322771,
+      "p97_5": 0.0669042985399063,
+      "positive_repeats": 40
+    }
+  },
+  "historical_gt_crosscheck": {
+    "total": 61,
+    "mismatches": []
+  }
+}

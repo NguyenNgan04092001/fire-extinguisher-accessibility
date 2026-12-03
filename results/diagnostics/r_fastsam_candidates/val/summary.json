@@ -1,0 +1,21 @@
+{
+  "scope": "GT fire geometry + GT obstacle r, FastSAM on v3 val; NOT end-to-end",
+  "split": "val",
+  "images": 6,
+  "single": {
+    "n": 6,
+    "mae": 0.24316546652034846,
+    "rmse": 0.27303094311430376,
+    "pearson": -0.4593575845637957
+  },
+  "union_exploratory": {
+    "n": 6,
+    "mae": 0.46810654426326725,
+    "rmse": 0.48853097885398206,
+    "pearson": 0.6729758491037267
+  },
+  "images_with_multiple_accepted_candidates": 6,
+  "images_without_candidates": 0,
+  "images_with_multiple_gt_fire_instances": 0,
+  "note": "For validation diagnostics only. Do not infer real-world safety or automatic end-to-end accuracy."
+}

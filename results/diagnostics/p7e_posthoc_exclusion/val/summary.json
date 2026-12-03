@@ -1,0 +1,54 @@
+{
+  "scope": "VAL only; predicted extinguisher geometry; GT used solely for matching/scoring; not end-to-end q or accessibility evaluation",
+  "images_scanned": 36,
+  "gt_fire_total": 39,
+  "matched_fire_total": 37,
+  "unmatched_gt_fires": 2,
+  "unmatched_predicted_fires": 3,
+  "all_matched": {
+    "n": 37,
+    "mae_original": 0.1749155303233531,
+    "mae_excluded": 0.17477626892454973,
+    "rmse_original": 0.24411717537324853,
+    "rmse_excluded": 0.2441157056478282,
+    "improved_instances": 1,
+    "worsened_instances": 0,
+    "unchanged_instances": 36
+  },
+  "multi_detected_images_only": {
+    "n": 8,
+    "mae_original": 0.0716520248994095,
+    "mae_excluded": 0.07100794092994385,
+    "rmse_original": 0.09068208333030973,
+    "rmse_excluded": 0.09066378264691728,
+    "improved_instances": 1,
+    "worsened_instances": 0,
+    "unchanged_instances": 7
+  },
+  "gt_obstacle_positive_only": {
+    "n": 8,
+    "mae_original": 0.06584687538873267,
+    "mae_excluded": 0.06584687538873267,
+    "rmse_original": 0.10526633437782382,
+    "rmse_excluded": 0.10526633437782382,
+    "improved_instances": 0,
+    "worsened_instances": 0,
+    "unchanged_instances": 8
+  },
+  "actually_removed_pixels_only": {
+    "n": 3,
+    "mae_original": 0.0651670977207644,
+    "mae_excluded": 0.06344954046885601,
+    "rmse_original": 0.07945302569609533,
+    "rmse_excluded": 0.07939731282306496,
+    "improved_instances": 1,
+    "worsened_instances": 0,
+    "unchanged_instances": 2
+  },
+  "notes": [
+    "Same original FastSAM candidate selected for both methods; this is post-hoc masking, NOT reranking.",
+    "Excluding other extinguishers is a semantic assumption, not a universal safety rule.",
+    "All results are matched-instance diagnostics; unmatched GT objects are explicitly counted.",
+    "Validation data must not be reused for repeated threshold search; held-out test was never accessed."
+  ]
+}
